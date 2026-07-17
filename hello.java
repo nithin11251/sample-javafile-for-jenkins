@@ -2,6 +2,6 @@
   public static void main(String[] args){
     System.out.println("hello World");
    System.out.println("Welcome to jenkins");
-   System.out.println("Hello jenkins");
+   System.out.println("Hello jenkins!");
   }
 }
